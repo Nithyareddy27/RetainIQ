@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RetentionIQ</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI',sans-serif;
+        }
+
+        body{
+            height:100vh;
+            background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .container{
+            width:900px;
+            height:550px;
+            background:white;
+            border-radius:25px;
+            overflow:hidden;
+            display:flex;
+            box-shadow:0px 20px 50px rgba(0,0,0,0.3);
+        }
+
+        .left{
+            flex:1;
+            background:linear-gradient(135deg,#2563eb,#1d4ed8);
+            color:white;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            padding:50px;
+        }
+
+        .left h1{
+            font-size:48px;
+            margin-bottom:20px;
+        }
+
+        .left p{
+            font-size:18px;
+            line-height:1.8;
+        }
+
+        .right{
+            flex:1;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background:#f8fafc;
+        }
+
+        .login-box{
+            width:80%;
+        }
+
+        .login-box h2{
+            text-align:center;
+            margin-bottom:30px;
+            color:#1e293b;
+        }
+
+        input{
+            width:100%;
+            padding:15px;
+            margin-bottom:20px;
+            border:none;
+            border-radius:12px;
+            background:#e2e8f0;
+            font-size:16px;
+        }
+
+        button{
+            width:100%;
+            padding:15px;
+            border:none;
+            border-radius:12px;
+            background:#2563eb;
+            color:white;
+            font-size:18px;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        button:hover{
+            background:#1d4ed8;
+            transform:scale(1.02);
+        }
+
+        .tag{
+            text-align:center;
+            margin-top:20px;
+            color:gray;
+            font-size:14px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="left">
+
+        <h1>RetentionIQ</h1>
+
+        <p>
+            AI Powered Customer Retention Platform
+            <br><br>
+            ✓ Predict Customer Churn
+            <br>
+            ✓ Identify High Risk Customers
+            <br>
+            ✓ Recommend Retention Strategies
+            <br>
+            ✓ Prevent Revenue Loss
+        </p>
+
+    </div>
+
+    <div class="right">
+
+        <div class="login-box">
+
+            <h2>Welcome Back</h2>
+
+            <input type="email" placeholder="Email">
+
+            <input type="password" placeholder="Password">
+
+            <a href="/dashboard">
+                <button>Login to Dashboard</button>
+            </a>
+
+            <div class="tag">
+                Built for Telecom Customer Intelligence
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

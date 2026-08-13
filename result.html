@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>RetentionIQ Result</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f4f6f9;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.card{
+background:white;
+padding:40px;
+width:600px;
+border-radius:15px;
+box-shadow:0 0 15px rgba(0,0,0,0.1);
+}
+
+h1{
+color:#2563eb;
+}
+
+.metric{
+margin:15px 0;
+font-size:20px;
+}
+
+button{
+background:#2563eb;
+color:white;
+padding:12px 25px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Customer Analysis Report</h1>
+
+<div class="metric">
+<b>Status:</b> {{status}}
+</div>
+
+<div class="metric">
+<b>Risk Score:</b> {{risk}}%
+</div>
+
+<div class="metric">
+<b>Customer Lifetime Value:</b> ₹{{clv}}
+</div>
+
+<div class="metric">
+<b>Priority Level:</b> {{priority}}
+</div>
+
+<div class="metric">
+<b>Recommended Action:</b> {{action}}
+</div>
+
+<div class="metric">
+<b>Revenue Saved:</b> ₹{{revenue}}
+</div>
+
+<br>
+
+<a href="/dashboard">
+<button>Analyze Another Customer</button>
+</a>
+
+</div>
+
+</body>
+</html>
